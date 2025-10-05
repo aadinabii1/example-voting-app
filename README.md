@@ -4,8 +4,7 @@
 This project is based on the official Docker example:  
 👉 [Docker Samples - Example Voting App](https://github.com/dockersamples/example-voting-app)
 
-All the **application code** comes from that repo —  
-but the **Docker Compose configuration** (`docker-compose.yml`) is written by **me**  
+All the **application code** comes from that repo —  but the **Docker Compose configuration** (`docker-compose.yml`) is written by **me**  
 as part of my DevOps learning journey.
 
 ---
@@ -70,5 +69,6 @@ This way, the repo stays clean and focused on my learning objective.
 
 Thanks to the Docker team for providing such a great learning example.
 It’s a perfect foundation for anyone practicing Docker Compose and container orchestration.
+
 
 
